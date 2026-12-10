@@ -122,8 +122,6 @@ junit.xml
 # Mac OS generated
 .DS_Store
 
-
-
 uploads/*
 !uploads/.gitkeep
 .vs
@@ -150,3 +148,29 @@ packages/back-office-subscribers/lib/prisma-client
 cypress/cucumber-json/
 cypress/screenshots/
 cypress/videos/
+
+# Local .terraform directories
+**/.terraform
+**/.terragrunt-cache
+
+# .tfstate files
+*.tfstate
+*.tfstate.*
+
+# Terraform lock files in modules
+.terraform.lock.hcl
+!app/stacks/**/.terraform.lock.hcl
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
+
+# Ignore override files as they are usually used to override resources locally and so
+# are not checked in
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Pre-commit hooks
+providers-tmp.tf
