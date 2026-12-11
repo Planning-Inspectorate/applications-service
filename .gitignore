@@ -150,3 +150,6 @@ packages/back-office-subscribers/lib/prisma-client
 cypress/cucumber-json/
 cypress/screenshots/
 cypress/videos/
+
+# Terraform local state/providers
+.terraform/
