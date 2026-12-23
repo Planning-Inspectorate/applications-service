@@ -128,6 +128,7 @@ model Project {
 	subProjectType                                    String?                @db.NVarChar(1000)
 	sourceSystem                                      String?
 	stage                                             String?
+	dcoStatus                                       String?
 	projectLocation                                   String?
 	projectLocationWelsh                              String?
 	projectEmailAddress                               String?
@@ -155,6 +156,7 @@ model Project {
 	dateOfReOpenRelevantRepresentationStart           DateTime?              @db.Date
 	dateOfReOpenRelevantRepresentationClose           DateTime?              @db.Date
 	confirmedStartOfExamination                       DateTime?              @db.Date
+	exAAnticipatedExaminationCloseDate                 DateTime?              @db.Date
 	dateTimeExaminationEnds                           DateTime?              @db.Date
 	stage4ExtensionToExamCloseDate                    DateTime?              @db.Date
 	stage5ExtensionToRecommendationDeadline           DateTime?              @db.Date

@@ -270,6 +270,7 @@ const mapBackOfficeApplicationToApi = (application) => {
 		'easting',
 		'northing',
 		'stage',
+		'dcoStatus',
 		'anticipatedDateOfSubmission',
 		'anticipatedSubmissionDateNonSpecific',
 		'confirmedDateOfDecision',
@@ -316,7 +317,7 @@ const mapBackOfficeApplicationToApi = (application) => {
 		subProjectType: application.subProjectType,
 		additionalDetails: application.additionalDetails,
 		regions: application.regions?.split(','), // TODO store in separate table not CSV
-		anticipatedCloseOfExamination: application.ExaminationTimetable?.[0]?.date ?? null
+		anticipatedCloseOfExamination: application.exAAnticipatedExaminationCloseDate ?? null
 	};
 };
 
@@ -353,6 +354,7 @@ const mapResponseBackToNILegacyFormat = (application) => {
 		Proposal: application.projectType,
 		Summary: application.projectDescription,
 		Stage: stageMap[application.stage],
+		dcoStatus: application.dcoStatus,
 		PromoterName: application.applicantName,
 		PromoterFirstName: application.applicantFirstName,
 		PromoterLastName: application.applicantLastName,

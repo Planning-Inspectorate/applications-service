@@ -288,15 +288,35 @@ describe('application.mapper', () => {
 				);
 			});
 
-			it('maps anticipatedCloseOfExamination from ExaminationTimetable when present', () => {
+			it('maps anticipatedCloseOfExamination fromexAAnticipatedExmainationCloseDate', () => {
 				const application = {
 					...APPLICATION_DB,
 					applicant: null,
 					stage: 'examination',
+					exAAnticipatedExaminationCloseDate: '2025-12-12',
 					ExaminationTimetable: [{ date: '2025-12-11' }]
 				};
 				const result = mapBackOfficeApplicationToApi(application);
-				expect(result.anticipatedCloseOfExamination).toBe('2025-12-11');
+				expect(result.anticipatedCloseOfExamination).toBe('2025-12-12');
+			});
+
+			it('maps anticipatedCloseOfExamination to null when the dedicated date is not set', () => {
+				const application = {
+					...APPLICATION_DB,
+					exaAnticipatedExaminationCloseDate: null,
+					ExaminationTimetable: [{ date: '2025-12-11' }]
+				};
+				const result = mapBackOfficeApplicationToApi(application);
+				expect(result.anticipatedCloseOfExamination).toBeNull();
+			});
+
+			it('maps dcoStatus from back office application data', () => {
+				const application = {
+					...APPLICATION_DB,
+					dcoStatus: 'granted'
+				};
+				const result = mapBackOfficeApplicationToApi(application);
+				expect(result.dcoStatus).toBe('granted');
 			});
 		});
 		describe('when applicant exists', () => {
@@ -363,7 +383,13 @@ describe('application.mapper', () => {
 	});
 	describe('mapBackOfficeApplicationsToApi', () => {
 		it('maps back office applications data to api format', () => {
-			const result = mapBackOfficeApplicationsToApi([APPLICATION_DB]);
+			const result = mapBackOfficeApplicationsToApi([
+				{
+					...APPLICATION_DB,
+					dcoStatus: 'granted',
+					exAAnticipatedExaminationCloseDate: '2025-12-12'
+				}
+			]);
 			expect(result[0]).toEqual(
 				expect.objectContaining({
 					...APPLICATION_API_V1,
@@ -373,7 +399,9 @@ describe('application.mapper', () => {
 					deadlineForAcceptanceDecision: '2023-01-30',
 					deadlineForDecision: null,
 					deadlineForSubmissionOfRecommendation: null,
-					isMaterialChange: undefined
+					isMaterialChange: undefined,
+					dcoStatus: 'granted',
+					AnticipatedCloseOfExamination: '2025-12-12'
 				})
 			);
 		});

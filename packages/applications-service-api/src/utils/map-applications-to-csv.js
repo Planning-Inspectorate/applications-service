@@ -43,6 +43,21 @@ const formatStageForCSV = (application) => {
 	return name;
 };
 
+const formatDcoStatusForCSV = (application) => {
+	const statusNames = {
+		approved: 'Approved',
+		refused: 'Refused',
+		'split-decision': 'Split decision',
+		granted: 'Granted',
+		partially_consented: 'Partially consented',
+		quashed: 'Quashed',
+		redetermination: 'Redetermination',
+		withdrawn: 'Withdrawn',
+		revoked: 'Revoked'
+	};
+	return statusNames[application.dcoStatus] ?? '';
+};
+
 const shouldShowAnticipatedCloseDate = (application) => {
 	const stage = stageNameFromValue(application.Stage);
 
@@ -64,6 +79,7 @@ const mapApplicationsToCSV = (applications) => {
 		'Grid reference - Northing:': application.AnticipatedGridRefNorthing,
 		'GPS co-ordinates': application.LongLat?.join(', ') || '',
 		Stage: formatStageForCSV(application),
+		Decision: formatDcoStatusForCSV(application),
 		Description: application.Summary,
 		'Anticipated submission period': application.AnticipatedSubmissionDateNonSpecific,
 		'Date of application': application.DateOfDCOSubmission,
