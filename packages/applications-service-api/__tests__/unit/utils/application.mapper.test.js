@@ -303,7 +303,7 @@ describe('application.mapper', () => {
 			it('maps anticipatedCloseOfExamination to null when the dedicated date is not set', () => {
 				const application = {
 					...APPLICATION_DB,
-					exaAnticipatedExaminationCloseDate: null,
+					exAAnticipatedExaminationCloseDate: null,
 					ExaminationTimetable: [{ date: '2025-12-11' }]
 				};
 				const result = mapBackOfficeApplicationToApi(application);
