@@ -1,7 +1,7 @@
 {
 	"private": true,
 	"engines": {
-		"node": ">=22.21.0 <23.0.0"
+		"node": ">=26.15.1 <27.0.0"
 	},
 	"name": "applications-service",
 	"description": "Application - these are utility scripts for the whole repo",

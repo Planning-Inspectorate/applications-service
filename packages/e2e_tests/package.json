@@ -3,7 +3,7 @@
 	"version": "1.0.0",
 	"description": "Compatibility shim for the merged root e2e-tests suite",
 	"engines": {
-		"node": ">=22.0.0 <23.0.0"
+		"node": ">=26.15.1 <27.0.0"
 	},
 	"scripts": {
 		"test:open": "npm --prefix ../../e2e-tests run test:open",

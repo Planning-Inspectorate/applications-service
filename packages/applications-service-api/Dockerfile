@@ -1,5 +1,5 @@
 # Stage 1/2: Build
-FROM node:22-alpine3.22 AS build
+FROM node:26-alpine AS build
 
 # TODO: Remove this once these get fixed:
 # - https://github.com/vercel/turborepo/issues/1097
