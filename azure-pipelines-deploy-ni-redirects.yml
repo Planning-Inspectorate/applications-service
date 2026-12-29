@@ -73,14 +73,17 @@ jobs:
                   cat $OUTPUT_FILE
             - template: steps/node_script.yml@templates
               parameters:
+                nodeVersion: 26
                 script: npm ci
                 workingDirectory: $(Build.Repository.LocalPath)/packages/ni-redirects
             - template: steps/node_script.yml@templates
               parameters:
+                nodeVersion: 26
                 script: npm run test:cov
                 workingDirectory: $(Build.Repository.LocalPath)/packages/ni-redirects
             - template: steps/node_script.yml@templates
               parameters:
+                nodeVersion: 26
                 script: npm run deploy:${{ lower(parameters.environment) }}
                 workingDirectory: $(Build.Repository.LocalPath)/packages/ni-redirects
                 environmentVariables:
