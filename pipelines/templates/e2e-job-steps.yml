@@ -17,7 +17,7 @@ steps:
   - template: steps/node_script.yml@templates
     parameters:
       displayName: 'Install npm'
-      nodeVersion: 22
+      nodeVersion: 26
       script: npm ci
       workingDirectory: '$(System.DefaultWorkingDirectory)'
       environmentVariables:
@@ -42,7 +42,7 @@ steps:
   - template: steps/node_script.yml@templates
     parameters:
       displayName: 'Prepare artifact directories'
-      nodeVersion: 22
+      nodeVersion: 26
       workingDirectory: '$(System.DefaultWorkingDirectory)'
       script: |
         mkdir -p e2e-tests/cypress/cucumber-report
@@ -52,7 +52,7 @@ steps:
   - template: steps/node_script.yml@templates
     parameters:
       displayName: 'Create root CI env'
-      nodeVersion: 22
+      nodeVersion: 26
       workingDirectory: '$(System.DefaultWorkingDirectory)'
       script: |
         cat <<EOF > "$(RootCiEnvFile)"
@@ -62,7 +62,7 @@ steps:
   - template: steps/node_script.yml@templates
     parameters:
       displayName: 'Install root dependencies'
-      nodeVersion: 22
+      nodeVersion: 26
       workingDirectory: '$(System.DefaultWorkingDirectory)'
       script: |
         for attempt in 1 2 3; do
@@ -89,7 +89,7 @@ steps:
   - template: steps/node_script.yml@templates
     parameters:
       displayName: 'Install E2E dependencies'
-      nodeVersion: 22
+      nodeVersion: 26
       workingDirectory: '$(System.DefaultWorkingDirectory)'
       script: |
         for attempt in 1 2 3; do
@@ -118,7 +118,7 @@ steps:
   - template: steps/node_script.yml@templates
     parameters:
       displayName: 'Detect Docker Compose command'
-      nodeVersion: 22
+      nodeVersion: 26
       workingDirectory: '$(System.DefaultWorkingDirectory)'
       script: |
         if docker compose version > /dev/null 2>&1; then
@@ -135,7 +135,7 @@ steps:
   - template: steps/node_script.yml@templates
     parameters:
       displayName: 'Set unique Docker Compose project name'
-      nodeVersion: 22
+      nodeVersion: 26
       workingDirectory: '$(System.DefaultWorkingDirectory)'
       script: |
         compose_project_name="appsvc${BUILD_BUILDID}_${SYSTEM_JOBPOSITIONINPHASE:-1}_${SYSTEM_JOBATTEMPT:-1}"
@@ -145,7 +145,7 @@ steps:
   - template: steps/node_script.yml@templates
     parameters:
       displayName: 'Detect Cypress browser'
-      nodeVersion: 22
+      nodeVersion: 26
       workingDirectory: '$(System.DefaultWorkingDirectory)'
       script: |
         if command -v google-chrome > /dev/null 2>&1 || command -v google-chrome-stable > /dev/null 2>&1; then
@@ -162,7 +162,7 @@ steps:
   - template: steps/node_script.yml@templates
     parameters:
       displayName: 'Start infrastructure services'
-      nodeVersion: 22
+      nodeVersion: 26
       workingDirectory: '$(System.DefaultWorkingDirectory)'
       script: $(ComposeCommand) up -d mssql db redis api-mock-server
       environmentVariables:
@@ -171,7 +171,7 @@ steps:
   - template: steps/node_script.yml@templates
     parameters:
       displayName: 'Generate, migrate and seed database'
-      nodeVersion: 22
+      nodeVersion: 26
       script: |
         if [ ! -f packages/applications-service-api/.env ]; then
           cp packages/applications-service-api/.env.development packages/applications-service-api/.env
@@ -187,7 +187,7 @@ steps:
   - template: steps/node_script.yml@templates
     parameters:
       displayName: 'Start application services'
-      nodeVersion: 22
+      nodeVersion: 26
       workingDirectory: '$(System.DefaultWorkingDirectory)'
       script: $(ComposeCommand) up -d applications-service-api applications-web-app
       environmentVariables:
@@ -196,7 +196,7 @@ steps:
   - template: steps/node_script.yml@templates
     parameters:
       displayName: 'Wait for app health checks'
-      nodeVersion: 22
+      nodeVersion: 26
       workingDirectory: '$(System.DefaultWorkingDirectory)'
       environmentVariables:
         npm_config_cache: $(ComposeProjectName)
@@ -224,7 +224,7 @@ steps:
   - template: steps/node_script.yml@templates
     parameters:
       displayName: ${{ parameters.runDisplayName }}
-      nodeVersion: 22
+      nodeVersion: 26
       workingDirectory: '$(System.DefaultWorkingDirectory)'
       script: |
         ${{ parameters.runScript }}
@@ -234,7 +234,7 @@ steps:
   - template: steps/node_script.yml@templates
     parameters:
       displayName: 'Generate Cypress HTML report'
-      nodeVersion: 22
+      nodeVersion: 26
       workingDirectory: '$(System.DefaultWorkingDirectory)'
       script: npm --prefix e2e-tests run test:e2e:postprocess
       condition: always()
@@ -242,7 +242,7 @@ steps:
   - template: steps/node_script.yml@templates
     parameters:
       displayName: 'Capture docker compose logs'
-      nodeVersion: 22
+      nodeVersion: 26
       workingDirectory: '$(System.DefaultWorkingDirectory)'
       script: $(ComposeCommand) logs --no-color > e2e-tests/artifacts/docker-compose.log
       condition: always()
@@ -273,7 +273,7 @@ steps:
   - template: steps/node_script.yml@templates
     parameters:
       displayName: 'Stop docker compose services'
-      nodeVersion: 22
+      nodeVersion: 26
       workingDirectory: '$(System.DefaultWorkingDirectory)'
       script: $(ComposeCommand) down -v
       condition: always()
