@@ -53,11 +53,12 @@ Feature: Project Application documents page
 			| Deadline 4 Submission - 12.2.4 - Statement of Common Ground between the Applicant and Natural England (PDF, 403KB)                                                                                                                    | 3 September 2019 | Examination                            | Deadline 4              |
 			| Deadline 4 Submission - 12.2.3 - Statement of Common Ground between the Applicant and Historic England (PDF, 197KB)                                                                                                                   | 3 September 2019 | Examination                            | Deadline 4              |
 			| Deadline 2 Submission - 10.3.4 Updated Statement of Common Ground between the Applicant and Historic England (PDF, 283KB)                                                                                                             | 28 June 2019     | Examination                            | Deadline 2              |
-			| Additional Submission accepted at the discretion of the Examining Authority Ã¢â‚¬â€œ Agreed Statement of Common Ground between the Applicant and Public Health England (PDF, 268KB)                                                   | 23 May 2019      | Additional Submissions                 | Additional Submissions  |
+			| Additional Submission accepted at the discretion of the Examining Authority Ã¢â‚¬â€œ Agreed Statement of Common Ground between the Applicant and Public Health England (PDF, 268KB)                                                   | 23 May 2019      | Pre-examination                        | Additional Submissions  |
 			| Deadline 3 Submission - 11.4.9 Letters of no Impediment to the Applicant from Natural England (PDF, 470KB)                                                                                                                            | 8 February 2019  | Examination                            | Deadline 3              |
 			| Deadline 3 Submission - A statement on Climate Change and Carbon Sequestration, supported by a partial transcript of evidence given by the Chairman of Natural England to the Environmental Audit Committee on 23rd July (PDF, 580KB) | 8 February 2019  | Examination                            | Deadline 3              |
-			| 6.4.8.9 Environmental Statement - Letter of No Impediment Request and Response From Natural England (PDF, 9MB)         	From NULL on behalf of Removed                                                                                | 23 November 2018 | Acceptance                             | Environmental Statement |
-			| 6.4.8.8 Environmental Statement - Natural England Initial Advice DAS (PDF, 246KB)      	From NULL on behalf of Removed                                                                                                                | 23 November 2018 | Acceptance                             | Environmental Statement |
+			| 6.4.8.9 Environmental Statement - Letter of No Impediment Request and Response From Natural England (PDF, 9MB)         	From NULL on behalf of NULL                                                                                   | 23 November 2018 | Developer's application                | Environmental Statement |
+			| 6.4.8.8 Environmental Statement - Natural England Initial Advice DAS (PDF, 246KB)      	From NULL on behalf of NULL                                                                                                                   | 23 November 2018 | Developer's application                | Environmental Statement |
+		Then I can verify that the project documents displayed in descending order
 		When I enter text "" into search field
 		And I click on search button
 		Then I verify text "Showing 1 to 25 of 987 results" is present on the page
@@ -106,8 +107,8 @@ Feature: Project Application documents page
 			| name                   | filterAmount | expectedLabel           | sum |
 			| pre-application        | 2            | Pre-application         | 7   |
 			| developers-application | 7            | Developer's application | 258 |
-			| acceptance             | 11           | Acceptance              | 266 |
-			| pre-examination        | 6            | Pre-examination         | 24  |
+			| acceptance             | 4            | Acceptance              | 8   |
+			| pre-examination        | 5            | Pre-examination         | 24  |
 			| examination            | 20           | Examination             | 671 |
 			| recommendation         | 1            | Recommendation          | 1   |
 			| decision               | 5            | Decision                | 16  |
@@ -118,7 +119,7 @@ Feature: Project Application documents page
 		When I click on "Documents" link
 		Then all the filter stages should "not be visible" by default
 		And I click on "pre-application" section
-		And I select "stage-1" checkbox
+		And I select "stage-pre-application" checkbox
 		And I click on Apply button to apply filters
 		Then I can verify that below project documents were returned
 			| Document                                                                           | Date             | Stage           | Title                                   |
@@ -134,13 +135,13 @@ Feature: Project Application documents page
 		When I click on "Documents" link
 		Then all the filter stages should "not be visible" by default
 		And I click on "pre-application" section
-		And I select "stage-1" checkbox
+		And I select "stage-pre-application" checkbox
 		And I click on "acceptance" section
-		And I select "stage-2" checkbox
+		And I select "stage-acceptance" checkbox
 		And I click on Apply button to apply filters
 		Then I can verify that below project documents were returned
 			| Document                                                                               | Date             | Stage                                  | Title                                   |
-			| NULL (PDF, 92KB) From NULL on behalf of Notification of Decision to Accept Application | 14 December 2018 | Acceptance                             | Acceptance letter                       |
+			| NULL (PDF, 92KB) From NULL on behalf of NULL                                           | 14 December 2018 | Acceptance                             | Acceptance letter                       |
 			| Late scoping consultation response (PDF, 79KB)                                         | 25 January 2018  | Pre-application                        | Environmental Impact Assessment Scoping |
 			| Adopted by the Secretary of State on 19 January 2018 (PDF, 5MB)                        | 19 January 2018  | Pre-application                        | Environmental Impact Assessment Scoping |
 			| Late scoping consultation response (PDF, 191KB)                                        | 11 January 2018  | Pre-application                        | Environmental Impact Assessment Scoping |

@@ -1,0 +1,1568 @@
+{
+  "projectData": {
+    "caseReference": "EN010116",
+    "projectName": "North Lincolnshire Green Energy Park [e2e test case]",
+    "proposal": "EN01 - Generating Stations",
+    "summary": "[This case is used for e2e tests-do not change the case data]. The Project consists of an Energy Recovery Facility (ERF) converting up to 650,000 tonnes per annum of Refuse Derived Fuel (RDF) to generate a maximum of 95 Mega Watts of electrical output (MWe) and/or 380 Mega Watts of thermal output (MWt) to provide power, heat and steam on the site of the operating Flixborough Wharf on the River Trent. The Project will incorporate battery storage, hydrogen production from the electrolysis of water, hydrogen storage, heat and steam storage. It will also include heat-treatment of bottom and fly ash, concrete block manufacturing, carbon dioxide capture and utilisation and an extended district heat network of 5km, power and gas network to service the nearby proposed housing development. Development at the site will also include the following associated measures to allow access to and from the site by road, rail or river, with a correspondingly reduced environmental impact: i. an extension to Flixborough Wharf; ii. the reopening of a 9km single track railway line that connects Flixborough Wharf with the steel works at Scunthorpe; iii. a railhead complex to handle the RDF and concrete products; and iv. a new road alignment to facilitate the flow of traffic accessing the site from the south.",
+    "stage": 3,
+    "promoterName": "North Lincolnshire Green Energy Park Limited",
+    "promoterFirstName": "",
+    "promoterLastName": "",
+    "applicantEmailAddress": "chris.bungay@planninginspectorate.gov.uk",
+    "applicantPhoneNumber": "",
+    "webAddress": "https://northlincolnshiregreenenergypark.co.uk/",
+    "projectEmailAddress": "webteam@planninginspectorate.gov.uk",
+    "region": "Yorkshire and the Humber",
+    "projectLocation": "Flixborough Wharf, Flixborough Industrial Estate, North Lincolnshire.       ",
+    "anticipatedGridRefEasting": 485899,
+    "anticipatedGridRefNorthing": 414508,
+    "mapZoomLevel": "Region",
+    "anticipatedDateOfSubmission": null,
+    "anticipatedSubmissionDateNonSpecific": "Q3 2021",
+    "dateOfDcoSubmission": null,
+    "dateOfDcoAcceptanceNonAcceptance": null,
+    "dateOfPreliminaryMeeting": null,
+    "confirmedStartOfExamination": null,
+    "dateTimeExaminationEnds": null,
+    "dateOfRepresentationPeriodOpen": "2023-08-01",
+    // MySQL seed uses DATE_ADD(NOW(), INTERVAL 1 YEAR); seeding picks a random date next calendar year.
+    "dateOfRelevantRepresentationClose": "2027-12-22",
+    "dateRRepAppearOnWebsite": null,
+    "stage4ExtensiontoExamCloseDate": null,
+    "stage5ExtensiontoRecommendationDeadline": null,
+    "stage5ExtensiontoDecisionDeadline": null,
+    "dateOfRecommendations": null,
+    "confirmedDateOfDecision": null,
+    "dateProjectWithdrawn": null,
+    "sourceSystem": null,
+    "dateOfNonAcceptance": "2022-11-30 00:00:00",
+    // Legacy NI field, no match in current DB
+    "documents": null,
+    // Legacy NI field, no match in current DB
+    "latLong": "53.620078025496,-0.70283147423378",
+    // Legacy NI field, no match in current DB
+    "applicantDescriptionOfProject": null,
+    // Legacy NI field, no match in current DB
+    "caseLeaderName": null,
+    // Legacy NI field, no match in current DB
+    "commissioner": null,
+    "dateProjectAppearsOnWebsite": null,
+    "dateOfDcoAcceptance": null,
+    // Legacy NI field, no match in current DB
+    "promotersPublicity": "2023-01-01",
+    // Legacy NI field, no match in current DB
+    "startDateOfPeriodforCommentsOnRelevantReps": null,
+    // Legacy NI field, no match in current DB
+    "periodOfCommentsOnRelevantRepresentationsEnds": null,
+    // Legacy NI field, no match in current DB
+    "dateDetailedRepresentationsPeriodOpens": null,
+    // Legacy NI field, no match in current DB
+    "dateDetailedRepresentationsPeriodClose": null,
+    // Legacy NI field, no match in current DB
+    "dateCommentsOnDetailedRepresentationsPeriodOpens": null,
+    // Legacy NI field, no match in current DB
+    "dateCommentsOnDetailedRepresentationsClose": null,
+    // Legacy NI field, no match in current DB
+    "dateOfReceivingLir": null,
+    // Legacy NI field, no match in current DB
+    "deadlineForLir": null,
+    // Legacy NI field, no match in current DB
+    "dateCommentsPeriodofLirOpens": null,
+    // Legacy NI field, no match in current DB
+    "dateCommentsPeriodofLirCloses": null,
+    // Legacy NI field, no match in current DB
+    "dateOfNextExaminationHearing": null,
+    // Legacy NI field, no match in current DB
+    "notesRegardingNextExaminationHearing": null,
+    // Legacy NI field, no match in current DB
+    "descriptionOfLocation": null,
+    // Legacy NI field, no match in current DB
+    "singleOrLinear": null,
+    // Legacy NI field, no match in current DB
+    "startGridE": null,
+    // Legacy NI field, no match in current DB
+    "startGridN": null,
+    // Legacy NI field, no match in current DB
+    "middleGridE": null,
+    // Legacy NI field, no match in current DB
+    "middleGridN": null,
+    // Legacy NI field, no match in current DB
+    "endGridE": null,
+    // Legacy NI field, no match in current DB
+    "endGridN": null,
+    "modified": "2021-10-26 10:32:16",
+    // Legacy NI field, no match in current DB
+    "dateOfCommissionerAppointment": null,
+    // Legacy NI field, no match in current DB
+    "timeOfRelevantRepresentationClose": null,
+    // Legacy NI field, no match in current DB
+    "twitterAccountName": null,
+    // Legacy NI field, no match in current DB
+    "siNumber": null,
+    "caseSubType": null
+  },
+  "documentData": [
+    {
+      "id": 164,
+      "dataId": "EN010116-Advice-00001-1",
+      "caseReference": "EN010116",
+      "stage": 0,
+      "type": "Advice Attachment",
+      "filter1": "Advice Attachment",
+      "filter2": null,
+      // Legacy NI field, no match in current DB
+      "category": null,
+      "description": null,
+      "size": 80860,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000001-Smalll Test document for Doc upload.pdf",
+      "status": "Published",
+      "datePublished": "2018-09-24",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": null,
+      "representative": null,
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 12:21:21",
+      "dateCreated": "2016-04-07 10:28:07"
+    },
+    {
+      "id": 165,
+      "dataId": "EN010116-000001",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Environmental Impact Assessment Scoping",
+      "filter1": "Environmental Impact Assessment Scoping",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "Scoping Report submitted to the Secretary of State on 30 October 2020",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000001-Smalll Test document for Doc upload.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "North Lincolnshire Green Energy Park Ltd",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 10:49:48",
+      "dateCreated": "2021-10-25 10:48:45"
+    },
+    {
+      "id": 166,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 1",
+      "filter1": "Transboundary - 1",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 167,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 2",
+      "filter1": "Transboundary - 2",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 168,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 3",
+      "filter1": "Transboundary - 3",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 169,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 4",
+      "filter1": "Transboundary - 4",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 170,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 5",
+      "filter1": "Transboundary - 5",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 171,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 6",
+      "filter1": "Transboundary - 6",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 172,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 7",
+      "filter1": "Transboundary - 7",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 173,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 8",
+      "filter1": "Transboundary - 8",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 174,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 9",
+      "filter1": "Transboundary - 9",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 175,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 10",
+      "filter1": "Transboundary - 10",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 176,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 11",
+      "filter1": "Transboundary - 11",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 177,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 12",
+      "filter1": "Transboundary - 12",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 178,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 13",
+      "filter1": "Transboundary - 13",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 179,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 14",
+      "filter1": "Transboundary - 14",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 180,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 15",
+      "filter1": "Transboundary - 15",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 181,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 16",
+      "filter1": "Transboundary - 16",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 182,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 17",
+      "filter1": "Transboundary - 17",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 183,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 18",
+      "filter1": "Transboundary - 18",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 184,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 19",
+      "filter1": "Transboundary - 19",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 185,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 20",
+      "filter1": "Transboundary - 20",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 186,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 21",
+      "filter1": "Transboundary - 21",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 187,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 22",
+      "filter1": "Transboundary - 22",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 188,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 23",
+      "filter1": "Transboundary - 23",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 189,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 24",
+      "filter1": "Transboundary - 24",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 190,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 25",
+      "filter1": "Transboundary - 25",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 191,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 26",
+      "filter1": "Transboundary - 26",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 192,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 27",
+      "filter1": "Transboundary - 27",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 193,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 28",
+      "filter1": "Transboundary - 28",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 194,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 29",
+      "filter1": "Transboundary - 29",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 195,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 30",
+      "filter1": "Transboundary - 30",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 196,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 31",
+      "filter1": "Transboundary - 31",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 197,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 32",
+      "filter1": "Transboundary - 32",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 198,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 33",
+      "filter1": "Transboundary - 33",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 199,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 34",
+      "filter1": "Transboundary - 34",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 200,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 35",
+      "filter1": "Transboundary - 35",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 201,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 36",
+      "filter1": "Transboundary - 36",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 202,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 37",
+      "filter1": "Transboundary - 37",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 203,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 38",
+      "filter1": "Transboundary - 38",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 204,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 39",
+      "filter1": "Transboundary - 39",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 205,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 40",
+      "filter1": "Transboundary - 40",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 206,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 41",
+      "filter1": "Transboundary - 41",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 207,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 42",
+      "filter1": "Transboundary - 42",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 208,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 43",
+      "filter1": "Transboundary - 43",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 209,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 44",
+      "filter1": "Transboundary - 44",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    },
+    {
+      "id": 210,
+      "dataId": "EN010116-000002",
+      "caseReference": "EN010116",
+      "stage": 1,
+      "type": "Transboundary - 45",
+      "filter1": "Transboundary - 45",
+      "filter2": "",
+      // Legacy NI field, no match in current DB
+      "category": "",
+      "description": "",
+      "size": 68105,
+      "mime": "application/pdf",
+      "path": "EN010116/EN010116-000002-Transboundary test document.pdf",
+      "status": "Published",
+      "datePublished": "2021-10-25",
+      // Legacy NI field, no match in current DB
+      "deadlineDate": null,
+      // Legacy NI field, no match in current DB
+      "personalName": "Regulation 32- Transboundary Screening",
+      "representative": "",
+      // Legacy NI field, no match in current DB
+      "whoFrom": null,
+      // Legacy NI field, no match in current DB
+      "docReference": null,
+      "author": null,
+      // Legacy NI field, no match in current DB
+      "details": null,
+      "lastModified": "2021-10-25 11:33:49",
+      "dateCreated": "2021-10-25 11:32:17"
+    }
+  ],
+  "representationData": [],
+  "registrationData": [],
+  "adviceData": [],
+  "timetableData": [],
+  "submissionData": []
+}

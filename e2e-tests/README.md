@@ -26,16 +26,25 @@ Examples:
 
 These tests do **not** create fresh projects or cases for each run.
 
-They rely on seeded or mocked application data that is already available in the local stack. A lot of the suite is hardcoded to specific projects and case references such as:
+They rely on seeded application data that is already available in the local stack.
 
-- `North Lincolnshire Green Energy Park`
-- `EN010116`
-- `Cleve Hill Solar Park`
-- `Hinkley Point C New Nuclear Power Station Material Change 1`
+Source-data snapshots for the six E2E cases are in
+`../packages/applications-service-api/prisma/e2e-fixtures`. They include case-linked
+records from the legacy NI MySQL database. Generated dates
+are marked with comments. Developer's application category from the legacy MySQL (NI) database is mapped to `developers_application`
+document stage.
 
-Because of that, you should seed the local database before running the suite.
+To seed the e2e cases run:
 
-Some registration scenarios do submit new registrations against those existing seeded cases. They use fixed names, emails and phone numbers in the test steps, so these tests are best treated as local regression tests against seeded data rather than isolated disposable environments.
+```shell
+npm run db:seed:e2e
+```
+
+This command is destructive for those cases and must only be used with a local development
+database. It runs separately from `db:seed` and aim to populate the database with cases against which the E2E tests were originally written.
+Populated registration-close dates are randomized within the next calendar year on each run.
+Generated e2e cases, representations and timetable IDs are randomized in the range
+`100000000` to MSSQL's integer maximum of `2147483647` on each run.
 
 ## Prerequisites
 

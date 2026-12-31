@@ -1,0 +1,282 @@
+{
+  "projectData": {
+    "caseReference": "TR033002",
+    "projectName": "Ho Ho Hooo",
+    "proposal": "TR03 - Harbour Facilities",
+    "summary": "This is a test on 23rd Dec 2019",
+    "stage": 4,
+    "promoterName": "Ray Auxias",
+    "promoterFirstName": null,
+    "promoterLastName": "Ray Auxias",
+    "applicantEmailAddress": "Ray.Auxias@gmail.com.fake",
+    "applicantPhoneNumber": "07111-966941",
+    "webAddress": "bbc.co.uk",
+    "projectEmailAddress": "NIEnquiries@planninginspectorate.gov.uk",
+    "region": "London",
+    "projectLocation": "Bristol",
+    "anticipatedGridRefEasting": 544309,
+    "anticipatedGridRefNorthing": 184126,
+    "mapZoomLevel": "Region",
+    "anticipatedDateOfSubmission": null,
+    "anticipatedSubmissionDateNonSpecific": null,
+    "dateOfDcoSubmission": null,
+    "dateOfDcoAcceptanceNonAcceptance": null,
+    "dateOfPreliminaryMeeting": null,
+    "confirmedStartOfExamination": null,
+    "dateTimeExaminationEnds": null,
+    "dateOfRepresentationPeriodOpen": "2020-02-16",
+    "dateOfRelevantRepresentationClose": "2020-02-17",
+    "dateRRepAppearOnWebsite": null,
+    "stage4ExtensiontoExamCloseDate": null,
+    "stage5ExtensiontoRecommendationDeadline": null,
+    "stage5ExtensiontoDecisionDeadline": null,
+    "dateOfRecommendations": null,
+    "confirmedDateOfDecision": null,
+    "dateProjectWithdrawn": null,
+    "sourceSystem": null,
+    "dateOfNonAcceptance": "0002-11-30 00:00:00",
+    // Legacy NI field, no match in current DB
+    "documents": "ShowSubmissionsTab",
+    // Legacy NI field, no match in current DB
+    "latLong": "51.537085690759, 0.080990777209404",
+    // Legacy NI field, no match in current DB
+    "applicantDescriptionOfProject": null,
+    // Legacy NI field, no match in current DB
+    "caseLeaderName": null,
+    // Legacy NI field, no match in current DB
+    "commissioner": null,
+    "dateProjectAppearsOnWebsite": null,
+    "dateOfDcoAcceptance": null,
+    // Legacy NI field, no match in current DB
+    "promotersPublicity": null,
+    // Legacy NI field, no match in current DB
+    "startDateOfPeriodforCommentsOnRelevantReps": null,
+    // Legacy NI field, no match in current DB
+    "periodOfCommentsOnRelevantRepresentationsEnds": null,
+    // Legacy NI field, no match in current DB
+    "dateDetailedRepresentationsPeriodOpens": null,
+    // Legacy NI field, no match in current DB
+    "dateDetailedRepresentationsPeriodClose": null,
+    // Legacy NI field, no match in current DB
+    "dateCommentsOnDetailedRepresentationsPeriodOpens": null,
+    // Legacy NI field, no match in current DB
+    "dateCommentsOnDetailedRepresentationsClose": null,
+    // Legacy NI field, no match in current DB
+    "dateOfReceivingLir": null,
+    // Legacy NI field, no match in current DB
+    "deadlineForLir": null,
+    // Legacy NI field, no match in current DB
+    "dateCommentsPeriodofLirOpens": null,
+    // Legacy NI field, no match in current DB
+    "dateCommentsPeriodofLirCloses": null,
+    // Legacy NI field, no match in current DB
+    "dateOfNextExaminationHearing": null,
+    // Legacy NI field, no match in current DB
+    "notesRegardingNextExaminationHearing": null,
+    // Legacy NI field, no match in current DB
+    "descriptionOfLocation": null,
+    // Legacy NI field, no match in current DB
+    "singleOrLinear": null,
+    // Legacy NI field, no match in current DB
+    "startGridE": null,
+    // Legacy NI field, no match in current DB
+    "startGridN": null,
+    // Legacy NI field, no match in current DB
+    "middleGridE": null,
+    // Legacy NI field, no match in current DB
+    "middleGridN": null,
+    // Legacy NI field, no match in current DB
+    "endGridE": null,
+    // Legacy NI field, no match in current DB
+    "endGridN": null,
+    "modified": "2020-02-17 14:30:30",
+    // Legacy NI field, no match in current DB
+    "dateOfCommissionerAppointment": null,
+    // Legacy NI field, no match in current DB
+    "timeOfRelevantRepresentationClose": null,
+    // Legacy NI field, no match in current DB
+    "twitterAccountName": null,
+    // Legacy NI field, no match in current DB
+    "siNumber": null,
+    "caseSubType": null
+  },
+  "documentData": [],
+  "representationData": [
+    {
+      "id": 3,
+      // Legacy NI field, no match in current DB
+      "projectName": "Edge Reg Test 1.4",
+      "caseReference": "TR033002",
+      // Legacy NI field, no match in current DB
+      "dataId": null,
+      "uniqueReference": "uniqueReference",
+      // Legacy NI field, no match in current DB
+      "webReference": null,
+      "personalName": "Suzan Smith",
+      "representative": null,
+      // Legacy NI field, no match in current DB
+      "indvdlOnBhalfName": null,
+      // Legacy NI field, no match in current DB
+      "orgOnBhalfName": null,
+      // Legacy NI field, no match in current DB
+      "agentOrgOnBhalfContactName": null,
+      "repFrom": "Myself",
+      // Legacy NI field, no match in current DB
+      "interestInLand": null,
+      // Legacy NI field, no match in current DB
+      "specifyOther": null,
+      // Legacy NI field, no match in current DB
+      "compulsoryAcquisitionHearing": null,
+      // Legacy NI field, no match in current DB
+      "representationOriginal": null,
+      "representationRedacted": "Some comments",
+      // Legacy NI field, no match in current DB
+      "relevantOrNot": null,
+      // Legacy NI field, no match in current DB
+      "submitFurtherWrittenReps": null,
+      // Legacy NI field, no match in current DB
+      "preliminaryMeeting": null,
+      // Legacy NI field, no match in current DB
+      "openFloorHearings": null,
+      // Legacy NI field, no match in current DB
+      "issuesSpecificHearings": null,
+      "dateRrepReceived": "2020-02-03 00:00:00",
+      // Legacy NI field, no match in current DB
+      "doNotPublish": null,
+      "attachments": "TR033002-000027"
+    }
+  ],
+  "registrationData": [
+    {
+      // Legacy NI field, no match in current DB
+      "id": 90,
+      // Legacy NI field, no match in current DB
+      "caseref": "TR033002",
+      // Legacy NI field, no match in current DB
+      "behalf": "me",
+      // Legacy NI field, no match in current DB
+      "mename": "Vijay",
+      // Legacy NI field, no match in current DB
+      "mebuild": "Test Street",
+      // Legacy NI field, no match in current DB
+      "mestreet": "Test Route",
+      // Legacy NI field, no match in current DB
+      "metown": "Test City",
+      // Legacy NI field, no match in current DB
+      "mecounty": "Test County",
+      // Legacy NI field, no match in current DB
+      "mecode": "BS1 6PN",
+      // Legacy NI field, no match in current DB
+      "mecountry": "UK",
+      // Legacy NI field, no match in current DB
+      "memail": "vijaya.vasantha@planninginspectorate.gov.uk",
+      // Legacy NI field, no match in current DB
+      "mephone": "01234567890",
+      // Legacy NI field, no match in current DB
+      "orgname": "",
+      // Legacy NI field, no match in current DB
+      "contactname": "",
+      // Legacy NI field, no match in current DB
+      "contactjob": "",
+      // Legacy NI field, no match in current DB
+      "orgbuild": "",
+      // Legacy NI field, no match in current DB
+      "orgstreet": "",
+      // Legacy NI field, no match in current DB
+      "orgtown": "",
+      // Legacy NI field, no match in current DB
+      "orgcounty": "",
+      // Legacy NI field, no match in current DB
+      "orgcode": "",
+      // Legacy NI field, no match in current DB
+      "orgcountry": "",
+      // Legacy NI field, no match in current DB
+      "orgmail": "",
+      // Legacy NI field, no match in current DB
+      "orgphone": "",
+      // Legacy NI field, no match in current DB
+      "youname": "",
+      // Legacy NI field, no match in current DB
+      "youbuild": "",
+      // Legacy NI field, no match in current DB
+      "youstreet": "",
+      // Legacy NI field, no match in current DB
+      "youtown": "",
+      // Legacy NI field, no match in current DB
+      "youcounty": "",
+      // Legacy NI field, no match in current DB
+      "youcode": "",
+      // Legacy NI field, no match in current DB
+      "youcountry": "",
+      // Legacy NI field, no match in current DB
+      "youmail": "",
+      // Legacy NI field, no match in current DB
+      "youphone": "",
+      // Legacy NI field, no match in current DB
+      "agname": "",
+      // Legacy NI field, no match in current DB
+      "agorgname": "",
+      // Legacy NI field, no match in current DB
+      "agbuild": "",
+      // Legacy NI field, no match in current DB
+      "agstreet": "",
+      // Legacy NI field, no match in current DB
+      "agtown": "",
+      // Legacy NI field, no match in current DB
+      "agcounty": "",
+      // Legacy NI field, no match in current DB
+      "agcode": "",
+      // Legacy NI field, no match in current DB
+      "agcountry": "",
+      // Legacy NI field, no match in current DB
+      "agmail": "",
+      // Legacy NI field, no match in current DB
+      "agphone": "",
+      // Legacy NI field, no match in current DB
+      "therep": "This is my represenation",
+      // Legacy NI field, no match in current DB
+      "validated": "2020-02-17 14:32:26",
+      // Legacy NI field, no match in current DB
+      "emailed": "2020-02-17 14:32:26",
+      // Legacy NI field, no match in current DB
+      "exported": "2020-02-17 15:00:03",
+      // Legacy NI field, no match in current DB
+      "webRef": 1,
+      // Legacy NI field, no match in current DB
+      "youorgname": null,
+      // Legacy NI field, no match in current DB
+      "contact": "email",
+      // Legacy NI field, no match in current DB
+      "paperId": null,
+      // Legacy NI field, no match in current DB
+      "interest": "yes",
+      // Legacy NI field, no match in current DB
+      "interestother": null,
+      // Legacy NI field, no match in current DB
+      "interesttypeowner": "owner",
+      // Legacy NI field, no match in current DB
+      "interesttypepower": null,
+      // Legacy NI field, no match in current DB
+      "interesttypeclaim": null,
+      // Legacy NI field, no match in current DB
+      "interesttypeother": null,
+      // Legacy NI field, no match in current DB
+      "cah": "yes",
+      // Legacy NI field, no match in current DB
+      "wr": "yes",
+      // Legacy NI field, no match in current DB
+      "pm": "yes",
+      // Legacy NI field, no match in current DB
+      "ofh": "yes",
+      // Legacy NI field, no match in current DB
+      "ish": "yes",
+      // Legacy NI field, no match in current DB
+      "created": "2020-02-17 14:32:26",
+      // Legacy NI field, no match in current DB
+      "modified": null
+    }
+  ],
+  "adviceData": [],
+  "timetableData": [],
+  "submissionData": []
+}

@@ -175,33 +175,35 @@ class PO_ProjectAppDocs extends PageObject {
 
 	verifyResultsReturned(table) {
 		const contents = table.hashes();
+		const normalize = (text) => text.replace(/\s/g, '');
 
-		this.identifiers.resultItems().each(($e1, index) => {
-			const actualText = $e1.text();
+		this.identifiers.resultItems().should(($results) => {
+			expect($results).to.have.length(contents.length);
+			const rows = [...$results];
+			const matchedIndexes = new Set();
 
-			if (!contents[index].Document) throw new Error(`No Document supplied`);
-			if (!contents[index].Date)
-				throw new Error(`No Date (Index - ${index}, Document - ${contents[index].Document})`);
-			if (!contents[index].Stage)
-				throw new Error(`No Stage (Index - ${index}, Document - ${contents[index].Document})`);
-			if (!contents[index].Title)
-				throw new Error(`No Title (Index - ${index}, Document - ${contents[index].Document})`);
-			//  Document
-			expect(actualText.replace(/\s/g, '').trim()).to.contain(
-				contents[index].Document.replace(/\s/g, '').trim()
-			);
-			//  Date
-			expect(actualText.replace(/\s/g, '').trim()).to.contain(
-				contents[index].Date.replace(/\s/g, '').trim()
-			);
-			//  Stage
-			expect(actualText.replace(/\s/g, '').trim()).to.contain(
-				contents[index].Stage.replace(/\s/g, '').trim()
-			);
-			//  Title
-			expect(actualText.replace(/\s/g, '').trim()).to.contain(
-				contents[index].Title.replace(/\s/g, '').trim()
-			);
+			contents.forEach((expected) => {
+				for (const field of ['Document', 'Date', 'Stage', 'Title']) {
+					expect(expected[field], `${field} supplied for ${expected.Document}`).to.be.a('string')
+						.and.not.be.empty;
+				}
+
+				const index = rows.findIndex((row, rowIndex) => {
+					if (matchedIndexes.has(rowIndex)) return false;
+					return (
+						normalize(row.textContent).includes(normalize(expected.Document)) &&
+						normalize(row.querySelector('[data-cy="published-date"]')?.textContent || '') ===
+							normalize(expected.Date) &&
+						normalize(row.querySelector('[data-cy="published-stage"]')?.textContent || '') ===
+							normalize(expected.Stage) &&
+						normalize(row.querySelector('[data-cy="published-title"]')?.textContent || '') ===
+							normalize(expected.Title)
+					);
+				});
+
+				expect(index, `matching result for ${JSON.stringify(expected)}`).to.be.at.least(0);
+				matchedIndexes.add(index);
+			});
 		});
 	}
 
